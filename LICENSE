@@ -1,21 +1,75 @@
-MIT License
+Dash Duel Proprietary License
 
-Copyright (c) 2026 Naumana Ali
+Copyright (c) 2026 Naumana Ali. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This license applies to Dash Duel, including its source code, level designs,
+graphics, text, documentation, screenshots and all other files in this
+repository (together, the "Software").
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Ownership
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+   The Software is owned by Naumana Ali (the "Owner"). All copyright and other
+   intellectual property rights in the Software remain with the Owner. The
+   Software is licensed to you, not sold. Nothing in this license transfers
+   ownership of the Software or any part of it to you.
+
+2. What you may do
+
+   Subject to the conditions below, you may:
+
+   a) view and read the source code where the Owner has published it,
+      including on GitHub;
+
+   b) download or clone a copy of the Software and run it on your own devices
+      solely to play the game for your own personal, non-commercial use; and
+
+   c) use the features of GitHub that its Terms of Service allow for public
+      repositories (such as viewing and forking within GitHub), only to the
+      extent those terms require. A fork does not grant you any of the rights
+      withheld in section 3.
+
+3. What you may not do
+
+   Unless the Owner has given you prior written permission, you may not:
+
+   a) copy the Software or any part of it, except as needed for section 2;
+
+   b) modify, adapt, translate or create derivative works based on the
+      Software, including its code, levels and artwork;
+
+   c) distribute, publish, host, upload, share, mirror or otherwise make the
+      Software or any modified version of it available to others;
+
+   d) sublicense, sell, rent, lease or lend the Software;
+
+   e) use the Software, or any part of it, for any commercial purpose,
+      including in a product, service, website, app or advertising, or to
+      generate revenue in any way; or
+
+   f) remove or alter this license, the copyright notice or any other notice
+      of ownership.
+
+4. Written permission
+
+   Any use not expressly permitted in section 2 requires the Owner's prior
+   written permission. Requests can be made by contacting the Owner through
+   the repository where the Software is published.
+
+5. Termination
+
+   Your rights under this license end automatically if you break any of its
+   terms. If that happens, you must stop using the Software and delete all
+   copies you have.
+
+6. No warranty
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+7. Limitation of liability
+
+   IN NO EVENT SHALL THE OWNER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+   FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OF OR OTHER
+   DEALINGS IN THE SOFTWARE.

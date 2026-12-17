@@ -1,0 +1,50 @@
+# --- Operating system files
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Editors and IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+.history/
+
+# --- AI assistant local settings
+.claude/settings.local.json
+
+# --- Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# --- Backups (kept on disk, not committed)
+*.bak
+*.orig
+*.old
+
+# --- Node.js (only if a package.json is ever added)
+node_modules/
+.npm/
+
+# --- Local environment / secrets
+.env
+.env.*
+
+# --- Build or test output (if added later)
+dist/
+build/
+coverage/

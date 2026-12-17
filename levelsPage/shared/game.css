@@ -1,0 +1,210 @@
+/* Dash Duel — shared styles for every level page */
+:root {
+  --bg: #10131a;
+  --panel: #1c2333;
+  --text: #f8fafc;
+  --muted: #94a3b8;
+  --green: #22c55e;
+  --green-dark: #16a34a;
+  --red: #ef4444;
+  --red-dark: #dc2626;
+  --stage-w: 840px;
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  /* keep clear of phone notches / home bars */
+  padding: env(safe-area-inset-top) env(safe-area-inset-right)
+           env(safe-area-inset-bottom) env(safe-area-inset-left);
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;  /* no long-press menu on iOS */
+  touch-action: manipulation;   /* no double-tap zoom outside the stage */
+  -webkit-user-select: none;
+  user-select: none;
+  overscroll-behavior: none;
+}
+
+/* ---- Bar above the game: back link, level name, score, progress */
+.topbar {
+  width: var(--stage-w);
+  max-width: calc(100vw - 24px);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+}
+
+.back-btn {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 14px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background: var(--green);
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .35);
+}
+.back-btn:hover { background: var(--green-dark); }
+
+.level-title {
+  flex: 1;
+  min-width: 0;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hud {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 600 15px/1 system-ui, Arial, sans-serif;
+}
+
+.progress {
+  width: clamp(60px, 18vw, 180px);
+  height: 6px;
+  background: #334;
+  border-radius: 999px;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .15);
+}
+.progress > i {
+  display: block;
+  height: 100%;
+  width: 0%;
+  background: #34d399;
+}
+
+/* ---- Game stage (size is set by game.js to fit the screen) */
+.stage {
+  position: relative;
+  /* game.js sets the exact size; this default just never overflows the screen */
+  width: min(840px, calc(100vw - 24px));
+  aspect-ratio: 2 / 1;
+  flex: none;
+  border: 2px solid #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  background: var(--panel);
+  touch-action: none;           /* no scroll / zoom while tapping to jump */
+  cursor: pointer;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* ---- Start / pause / game-over overlay */
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(6px, 2vw, 14px);
+  padding: 12px;
+  text-align: center;
+}
+.overlay[hidden] { display: none; }
+
+.overlay h2 {
+  margin: 0;
+  font-size: clamp(20px, 5vw, 38px);
+  font-weight: 900;
+  letter-spacing: .02em;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, .6);
+}
+.overlay p {
+  margin: 0;
+  font-size: clamp(12px, 2.4vw, 16px);
+  color: #e2e8f0;
+}
+.overlay .hint {
+  font-size: clamp(11px, 2.1vw, 14px);
+  color: #facc15;
+  font-weight: 600;
+}
+.overlay .hint[hidden] { display: none; }
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.buttons button {
+  min-height: 44px;             /* comfortable touch target */
+  padding: 0 18px;
+  font: 700 clamp(14px, 2.6vw, 17px) system-ui, Arial, sans-serif;
+  color: #fff;
+  background: var(--green);
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .35);
+  white-space: nowrap;
+}
+.buttons button:hover { background: var(--green-dark); }
+.buttons button[hidden] { display: none; }
+.buttons #restartBtn { background: var(--red); }
+.buttons #restartBtn:hover { background: var(--red-dark); }
+.buttons #levelsBtn { background: #475569; }
+.buttons #levelsBtn:hover { background: #334155; }
+
+/* ---- Very small stage (narrow phones held upright): shrink the overlay */
+.stage.compact .overlay { gap: 6px; padding: 6px; }
+.stage.compact .overlay h2 { font-size: 18px; }
+.stage.compact .overlay #overlayText { display: none; }
+.stage.compact .overlay .hint { font-size: 11px; }
+.stage.compact .buttons { gap: 6px; margin-top: 0; }
+.stage.compact .buttons button { min-height: 36px; padding: 0 12px; font-size: 13px; }
+
+/* ---- Phones held upright: the game works, but suggest rotating */
+.rotate-hint {
+  display: none;
+  margin: 10px 16px 0;
+  font-size: 13px;
+  color: var(--muted);
+  text-align: center;
+}
+@media (orientation: portrait) and (pointer: coarse) {
+  .rotate-hint { display: block; }
+}
+
+/* ---- Narrow screens: drop the attempt counter from the top bar */
+@media (max-width: 480px) {
+  .hud .attempt { display: none; }
+}
+
+/* ---- Very short screens (phones in landscape): tighten the top bar */
+@media (max-height: 420px) {
+  .topbar { padding: 4px 0; }
+  .back-btn { min-height: 34px; font-size: 14px; }
+  .level-title { display: none; }
+}
